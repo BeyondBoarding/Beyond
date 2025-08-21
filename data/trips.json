@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "cristiane-birthday-invite-only-2025",
+    "name": "Cristiane\u2019s Birthday Trip \u2014 Invite Only",
+    "location": "Private Location",
+    "type": "Private",
+    "startDate": "2025-11-15",
+    "endDate": "2025-11-20",
+    "price": 0,
+    "depositPct": 0.2,
+    "waitlist": false,
+    "inviteOnly": true,
+    "image": "https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&dpr=1"
+  },
+  {
+    "slug": "jamaica-oct-2025",
+    "name": "Jamaica Escape \u2014 October 2025",
+    "location": "Ocho Rios, Jamaica",
+    "type": "International",
+    "startDate": "2025-10-05",
+    "endDate": "2025-10-10",
+    "price": 2600,
+    "depositPct": 0.2,
+    "waitlist": false,
+    "image": "https://images.pexels.com/photos/16181426/pexels-photo-16181426.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&dpr=1"
+  },
+  {
+    "slug": "costa-rica-oct-2025",
+    "name": "Costa Rica Eco-Luxe \u2014 October 2025",
+    "location": "Arenal & Pacific Coast, Costa Rica",
+    "type": "International",
+    "startDate": "2025-10-15",
+    "endDate": "2025-10-21",
+    "price": 2200,
+    "depositPct": 0.2,
+    "waitlist": false,
+    "image": "https://images.pexels.com/photos/16863807/pexels-photo-16863807.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&dpr=1"
+  },
+  {
+    "slug": "miami-dec-2025",
+    "name": "Miami Weekender \u2014 December 2025",
+    "location": "Miami, Florida",
+    "type": "Domestic",
+    "startDate": "2025-12-05",
+    "endDate": "2025-12-08",
+    "price": 1275,
+    "depositPct": 0.2,
+    "waitlist": false,
+    "image": "https://images.pexels.com/photos/32946039/pexels-photo-32946039.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&dpr=1"
+  },
+  {
+    "slug": "south-africa-dec-2025",
+    "name": "South Africa Journey \u2014 December 2025",
+    "location": "Johannesburg & Cape Town, South Africa",
+    "type": "International",
+    "startDate": "2025-12-10",
+    "endDate": "2025-12-19",
+    "price": 3200,
+    "depositPct": 0.2,
+    "waitlist": false,
+    "image": "https://images.pexels.com/photos/4064211/pexels-photo-4064211.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&dpr=1"
+  },
+  {
+    "slug": "cape-cod-new-years-2025",
+    "name": "Cape Cod New Year\u2019s Escape \u2014 3 Days",
+    "location": "Cape Cod, Massachusetts",
+    "type": "Domestic",
+    "startDate": "2025-12-30",
+    "endDate": "2026-01-02",
+    "price": 1450,
+    "depositPct": 0.2,
+    "waitlist": false,
+    "image": "https://images.pexels.com/photos/30712510/pexels-photo-30712510.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&dpr=1"
+  },
+  {
+    "slug": "cape-cod-wellness-fall-2025",
+    "name": "Cape Cod Health & Wellness Retreat \u2014 4 Days (Waitlist)",
+    "location": "Cape Cod, Massachusetts",
+    "type": "Domestic",
+    "startDate": "2025-10-24",
+    "endDate": "2025-10-27",
+    "price": 1450,
+    "depositPct": 0.2,
+    "waitlist": true,
+    "image": "https://images.pexels.com/photos/32589156/pexels-photo-32589156.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&dpr=1"
+  }
+]
